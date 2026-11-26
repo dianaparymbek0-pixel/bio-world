@@ -1,0 +1,170 @@
+
+/* 1. Барлық элементтердің бастапқы стилі */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Сайттың жалпы көрінісі */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f8f2;
+    color: #183d2b;
+    line-height: 1.6;
+}
+
+/* 3. Жоғарғы мәзір */
+
+header {
+    background-color: #14532d;
+    color: white;
+    padding: 22px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* 4. Басты бет */
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(
+        135deg,
+        #d9f5df,
+        #8dcfa0
+    );
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+/* 5. Батырма */
+
+.btn {
+    display: inline-block;
+    background-color: #15803d;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* 6. Бөлімдердің тақырыбы */
+
+.section-title {
+    text-align: center;
+    padding: 45px 15px 25px;
+    font-size: 27px;
+}
+
+/* 7. Карточкалар */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px 6% 60px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px 15px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+}
+
+.card span {
+    font-size: 40px;
+}
+
+.card h3 {
+    color: #15803d;
+    margin: 12px 0;
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 14px;
+}
+
+/* 8. Біз туралы */
+
+.about {
+    background-color: #dcefe0;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.about h2 {
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+/* 9. Төменгі бөлік */
+
+footer {
+    background-color: #14532d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* 10. Телефонға бейімдеу */
+
+@media (max-width: 600px) {
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 65px 18px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
